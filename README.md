@@ -30,3 +30,7 @@ lake build Challenge Solution
 
 - P. Erdős, F. Herzog, and G. Piranian, *Metric properties of polynomials*, J. Analyse Math. 6 (1958), 125–148.
 - [Erdős Problem #1039](https://www.erdosproblems.com/1039)
+
+## Proof development
+
+Hong Haomiao (洪浩淼) directed the project and maintains this repository. Gemini Neon generated and debugged the Lean proofs. Agents checked the target statements and ran the verification workflow.
